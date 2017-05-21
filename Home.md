@@ -12,6 +12,8 @@ PM> Install-Package WorkflowCore
 
 ## Fluent API
 
+Define workflows with the fluent API.
+
 ```c#
 public class MyWorkflow : IWorkflow
 {
